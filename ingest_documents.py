@@ -4,7 +4,7 @@ from langchain_core.documents import Document
 from langchain_community.vectorstores import FAISS
 from langchain_huggingface import HuggingFaceEmbeddings
 
-# Loading the Local data to be read
+# Local data insertion
 loader = PyPDFLoader(r"C:\Users\guita\OneDrive\Desktop\ConsultAI\data\Case-in-Point.pdf")
 pages = loader.load()
 
